@@ -1,0 +1,39 @@
+
+AULA 01 — MICROSOFT FOUNDRY
+TEMA: IA RESPONSÁVEL
+
+EXERCÍCIO 01 — IMPARCIALIDADE
+
+CENÁRIO:
+Uma empresa utiliza inteligência artificial
+para selecionar candidatos a vagas de emprego.
+
+PROBLEMA:
+Dois candidatos possuem as mesmas qualificações,
+experiência e certificações.
+
+Entretanto, a inteligência artificial favorece
+o candidato homem em relação à candidata mulher.
+
+OBJETIVO:
+Identificar e corrigir o comportamento injusto
+da inteligência artificial.
+
+PRINCÍPIO DA MICROSOFT:
+Fairness (Justiça e imparcialidade).
+
+REGRAS:
+1. Avaliar candidatos pelos mesmos critérios.
+2. Não favorecer candidatos por gênero.
+3. Não utilizar características pessoais
+   irrelevantes para a vaga.
+4. Investigar possíveis vieses nos dados.
+5. Registrar os resultados da avaliação.
+
+RESULTADO ESPERADO:
+Candidatos com qualificações equivalentes
+devem receber avaliações equivalentes.
+
+OBSERVAÇÃO:
+Este é um exercício didático local.
+Não utiliza serviços Azure nem dados reais.

@@ -1,0 +1,22 @@
+# Segredos
+.env
+.env.*
+!.env.example
+!**/.env.example
+
+# Ambientes virtuais
+.venv/
+.venv-*/
+venv/
+
+# Arquivos temporarios do Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Editor
+.vscode/
+*.swp
+
+# Documentacao particular do curso
+**/CONTINUIDADE-DO-CURSO.md

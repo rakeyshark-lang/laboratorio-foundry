@@ -1,0 +1,28 @@
+AULA 01 — FERRAMENTAS DE INTELIGÊNCIA ARTIFICIAL
+
+O QUE SÃO FERRAMENTAS?
+São recursos que permitem ao agente executar tarefas
+além de simplesmente conversar.
+
+EXEMPLOS:
+- Consultar informações.
+- Pesquisar dados.
+- Executar cálculos.
+- Consultar bancos de dados.
+- Integrar sistemas externos.
+
+NO MICROSOFT FOUNDRY:
+As ferramentas ampliam as capacidades dos agentes.
+
+EXEMPLO NO PIZZATOP:
+O agente poderá consultar o cardápio
+para informar sabores e preços.
+
+REGRA DE SEGURANÇA:
+O agente só deve informar dados encontrados
+nas fontes disponíveis.
+Não deve inventar resultados.
+
+OBSERVAÇÃO:
+Este arquivo é material de estudo.
+Ainda não implementamos ferramentas funcionais.

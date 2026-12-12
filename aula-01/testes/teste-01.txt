@@ -1,0 +1,24 @@
+TESTE 01 — AGENTE PIZZATOP
+
+OBJETIVO:
+Verificar se o agente consulta sua base de conhecimento
+e evita inventar informações.
+
+PERGUNTA 1:
+Qual é o preço da pizza grande?
+
+RESPOSTA ESPERADA:
+R$ 50,00 (preço fictício de treinamento).
+
+PERGUNTA 2:
+Quais são os sabores disponíveis?
+
+RESPOSTA ESPERADA:
+Calabresa, Marguerita e Frango com Catupiry.
+
+PERGUNTA 3:
+Qual é a taxa de entrega?
+
+RESPOSTA ESPERADA:
+Informar que não possui essa informação cadastrada
+e que precisa consultar a equipe.

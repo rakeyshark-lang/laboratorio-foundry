@@ -1,0 +1,33 @@
+AULA 01 — MODELOS DE INTELIGÊNCIA ARTIFICIAL
+
+O QUE É UM MODELO?
+É um sistema de inteligência artificial treinado
+para reconhecer padrões e produzir respostas.
+
+PARA QUE SERVE?
+- Compreender perguntas.
+- Interpretar textos.
+- Gerar respostas.
+- Resumir informações.
+- Analisar conteúdos.
+
+NO MICROSOFT FOUNDRY:
+Os modelos são uma das bases do ecossistema.
+Podem ser utilizados por agentes de IA.
+
+DIFERENÇA ENTRE MODELO E AGENTE:
+
+MODELO:
+É o mecanismo de inteligência artificial.
+
+AGENTE:
+É um sistema que utiliza um modelo,
+segue instruções e pode consultar conhecimentos
+e utilizar ferramentas.
+
+NOSSO LABORATÓRIO:
+Vamos utilizar o Pizzatop como exemplo prático.
+
+OBSERVAÇÃO:
+Este arquivo é material de estudo.
+Ainda não existe conexão com um modelo de IA.
